@@ -1,0 +1,7 @@
+{
+  "task": "property-tax-2026",
+  "description": "The 2026 Salt Lake County property tax payment (SaltLakeCoTreas, $57,888.98, 2026-12-02, Zions 8882) was coded to Sales Tax Payable, so the P&L read it as sales tax remitted. The same payment was booked to 67508 Real estate tax in 2024 ($50,351.24, txn 35998) and 2025 ($51,187.75, txn 50658); this moves it there too.",
+  "rows": [
+    { "txnId": "67181", "expectedAmount": 57888.98 }
+  ]
+}
