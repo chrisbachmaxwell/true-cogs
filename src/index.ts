@@ -2663,6 +2663,9 @@ const CLEANUP_TASKS: Record<
   // company payroll-tax account; move them to the 1040-ES personal-tax account
   // the accountant already uses, where the money map counts them as owner money.
   'jens-personal-taxes-2026': { file: 'jens-personal-taxes-2026.json', from: '21002', defaultTo: '21005' },
+  // 2026-12-03: the annual Salt Lake County property tax, miscoded to Sales
+  // Tax Payable (21900); 2024 and 2025's payments sit in 67508 Real estate tax.
+  'property-tax-2026': { file: 'property-tax-2026.json', from: '21900', defaultTo: '67508' },
   // Card-side AUTOPAY records whose category points back at a card instead of
   // the Credit Cards wash account. Three are AX Purple credits coded to AX
   // Purple itself (a self-cancelling no-op), one is a PLATINUM Amex credit
